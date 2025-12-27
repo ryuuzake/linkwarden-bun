@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@backend": ["./apps/backend/src"],
+      "@backend/*": ["./apps/backend/src/*"],
+      "@frontend": ["./apps/frontend/src"],
+      "@frontend/*": ["./apps/frontend/src/*"]
+    }
+  },
+  "include": [
+    "apps/backend/**/*",
+    "apps/frontend/**/*"
+  ]
+}
