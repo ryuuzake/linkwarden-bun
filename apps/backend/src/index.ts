@@ -45,6 +45,8 @@ const app = new Elysia()
 
   .listen(5000);
 
+export type app = typeof app
+
 console.log(`🦊 Elysia running at ${app.server?.hostname}:${app.server?.port}`);
 console.log(`📱 Frontend: http://localhost:3000`);
 console.log(`🔌 API: http://localhost:3000/api`);

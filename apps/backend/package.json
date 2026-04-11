@@ -16,15 +16,13 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@elysiajs/cors": "^1.1.0",
     "@elysiajs/openapi": "^1.4.13",
-    "@elysiajs/static": "^1.1.0",
     "@hookform/resolvers": "^3.9.0",
     "better-auth": "^1.4.9",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.1",
-    "elysia": "^1.1.0",
+    "elysia": "^1.4.19",
     "puppeteer-core": "^21.6.0",
     "sonner": "^1.5.0",
     "tailwind-merge": "^3.4.0",
